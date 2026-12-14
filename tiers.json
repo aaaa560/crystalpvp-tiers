@@ -1,6 +1,7 @@
 {
   "success": true,
   "crystal": {
+    "Steve": "HT1",
     "Frost_HT5": "HT5",
     "coeuatoyxvw": "HT5",
     "__Itzwithe__": "LT5",
@@ -103,6 +104,6 @@
     "BrunoSDC": "HT5",
     "skFinxx": "HT5"
   },
-  "updated_at": 1797209479,
+  "updated_at": 1797211614,
   "source": "crystalpvp-tierlist-bot"
 }
