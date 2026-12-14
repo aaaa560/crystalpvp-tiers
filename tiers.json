@@ -88,6 +88,8 @@
     "pojav_ht5": "LT5"
   },
   "sword": {
+    "Steve": "LT2",
+    "Alex": "HT3",
     "dagzxt": "HT4",
     "H4vokzzz": "HT5",
     "anotherkn": "LT4",
@@ -102,6 +104,6 @@
     "BrunoSDC": "HT5",
     "skFinxx": "HT5"
   },
-  "updated_at": 1797211614,
+  "updated_at": 1797212830,
   "source": "crystalpvp-tierlist-bot"
 }
