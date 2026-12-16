@@ -1,6 +1,7 @@
 {
   "success": true,
   "crystal": {
+    "Steve": "HT1",
     "Frost_HT5": "HT5",
     "coeuatoyxvw": "HT5",
     "__Itzwithe__": "LT5",
@@ -56,6 +57,7 @@
     "Decaptado": "HT5",
     "Swetsy__": "LT5",
     "slatropa22": "LT3",
+    "iwqqo": "LT3",
     "k1rbexp": "HT5",
     "HateShe": "LT4",
     "_yXzMtxxs01": "HT5",
@@ -88,9 +90,11 @@
     "RetiredKing": "LT2",
     "killermidasyt": "LT2",
     "Manteiga9728": "HT5",
-    "iwqqo": "LT3"
+    "iqwwo": "LT3"
   },
   "sword": {
+    "Steve": "LT2",
+    "Alex": "HT3",
     "dagzxt": "HT4",
     "H4vokzzz": "HT5",
     "anotherkn": "LT4",
@@ -106,6 +110,6 @@
     "skFinxx": "HT5",
     "swagideal": "LT4"
   },
-  "updated_at": 1797442506,
+  "updated_at": 1797442630,
   "source": "crystalpvp-tierlist-bot"
 }
