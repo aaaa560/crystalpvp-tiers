@@ -2,7 +2,7 @@
   "success": true,
   "crystal": {
     "133xx": "HT5",
-    "198EasyWin": "HT5",
+    "198Easywin": "LT5",
     "Aryton_Smoker": "LT3",
     "BasicWhey": "HT5",
     "Belonex00PVP": "LT5",
@@ -17,6 +17,7 @@
     "Espadachim_Roxo": "LT4",
     "Guibabilonio": "LT5",
     "HateShe": "LT4",
+    "IamEasyWin": "LT5",
     "Its_OMN": "LT4",
     "ItzCoca_cola": "LT5",
     "LowDowns": "LT4",
@@ -81,10 +82,7 @@
     "xpzdoidaumm": "HT5",
     "xqge": "LT4",
     "yDizzyUwU_": "LT5",
-    "zfaely": "LT5",
-    "XLeozinGG": "LT5",
-    "TossW": "LT4",
-    "jkz_guguia": "HT5"
+    "zfaely": "LT5"
   },
   "sword": {
     "198EasyWIn": "HT4",
@@ -103,9 +101,7 @@
     "skFinxx": "HT5",
     "swagideal": "LT4"
   },
-  "smp": {
-    "198EasyWin": "LT5"
-  },
+  "smp": {},
   "colors": {
     "crystal": {
       "HT1": {
@@ -200,6 +196,10 @@
         "primary": "#A84300",
         "secondary": "#A84300"
       },
+      "HT2": {
+        "primary": "#206694",
+        "secondary": "#206694"
+      },
       "LT2": {
         "primary": "#3498DB",
         "secondary": "#3498DB"
@@ -230,6 +230,6 @@
       }
     }
   },
-  "updated_at": 1798151094,
+  "updated_at": 1798151301,
   "source": "crystalpvp-tierlist-bot"
 }
