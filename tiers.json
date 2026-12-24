@@ -103,7 +103,6 @@
   },
   "smp": {
     "198EasyWin": "LT5",
-    "HateShe": "HT1",
     "sdx000": "HT3"
   },
   "colors": {
@@ -234,6 +233,6 @@
       }
     }
   },
-  "updated_at": 1798076256,
+  "updated_at": 1798076342,
   "source": "crystalpvp-tierlist-bot"
 }
