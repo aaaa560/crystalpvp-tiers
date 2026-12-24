@@ -17,7 +17,7 @@
     "Espadachim_Roxo": "LT4",
     "Guibabilonio": "LT5",
     "HateShe": "LT4",
-    "IamEasyWin": "LT5",
+    "IamEasyWin": "HT5",
     "Its_OMN": "LT4",
     "ItzCoca_cola": "LT5",
     "LowDowns": "LT4",
@@ -68,7 +68,7 @@
     "qDzn7": "LT3",
     "ragnarokxz_": "HT5",
     "rbt0667": "LT5",
-    "sdx000": "LT4",
+    "sdx000": "HT5",
     "shadowHDXD_": "HT5",
     "slatropa22": "LT3",
     "socafk": "LT5",
@@ -82,7 +82,13 @@
     "xpzdoidaumm": "HT5",
     "xqge": "LT4",
     "yDizzyUwU_": "LT5",
-    "zfaely": "LT5"
+    "zfaely": "LT5",
+    "ImNotAnchor": "LT3",
+    "confirmando_": "HT5",
+    "QzwkDtaps": "LT5",
+    "davi_756": "LT3",
+    "ObyxTheRage": "HT5",
+    "frfeh__": "LT5"
   },
   "sword": {
     "198EasyWIn": "HT4",
@@ -101,7 +107,6 @@
     "skFinxx": "HT5",
     "swagideal": "LT4"
   },
-  "smp": {},
   "colors": {
     "crystal": {
       "HT1": {
@@ -186,50 +191,8 @@
         "primary": "#D4843D",
         "secondary": "#FFDE90"
       }
-    },
-    "smp": {
-      "HT1": {
-        "primary": "#992D22",
-        "secondary": "#992D22"
-      },
-      "LT1": {
-        "primary": "#A84300",
-        "secondary": "#A84300"
-      },
-      "HT2": {
-        "primary": "#206694",
-        "secondary": "#206694"
-      },
-      "LT2": {
-        "primary": "#3498DB",
-        "secondary": "#3498DB"
-      },
-      "HT3": {
-        "primary": "#E67E22",
-        "secondary": "#E67E22"
-      },
-      "LT3": {
-        "primary": "#F1C40F",
-        "secondary": "#F1C40F"
-      },
-      "HT4": {
-        "primary": "#1F8B4C",
-        "secondary": "#1F8B4C"
-      },
-      "LT4": {
-        "primary": "#2ECC71",
-        "secondary": "#2ECC71"
-      },
-      "HT5": {
-        "primary": "#607D8B",
-        "secondary": "#607D8B"
-      },
-      "LT5": {
-        "primary": "#95A5A6",
-        "secondary": "#95A5A6"
-      }
     }
   },
-  "updated_at": 1798075457,
+  "updated_at": 1798075558,
   "source": "crystalpvp-tierlist-bot"
 }
