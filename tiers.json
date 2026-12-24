@@ -101,7 +101,9 @@
     "skFinxx": "HT5",
     "swagideal": "LT4"
   },
-  "smp": {},
+  "smp": {
+    "198EasyWin": "LT5"
+  },
   "colors": {
     "crystal": {
       "HT1": {
@@ -230,6 +232,6 @@
       }
     }
   },
-  "updated_at": 1798075794,
+  "updated_at": 1798075807,
   "source": "crystalpvp-tierlist-bot"
 }
