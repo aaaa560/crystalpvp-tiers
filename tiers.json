@@ -102,8 +102,7 @@
     "swagideal": "LT4"
   },
   "smp": {
-    "198EasyWin": "LT5",
-    "sdx000": "HT3"
+    "198EasyWin": "LT5"
   },
   "colors": {
     "crystal": {
@@ -233,6 +232,6 @@
       }
     }
   },
-  "updated_at": 1798076342,
+  "updated_at": 1798076354,
   "source": "crystalpvp-tierlist-bot"
 }
