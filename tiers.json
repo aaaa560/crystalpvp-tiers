@@ -208,6 +208,10 @@
         "primary": "#E67E22",
         "secondary": "#E67E22"
       },
+      "LT3": {
+        "primary": "#F1C40F",
+        "secondary": "#F1C40F"
+      },
       "HT4": {
         "primary": "#1F8B4C",
         "secondary": "#1F8B4C"
@@ -221,11 +225,11 @@
         "secondary": "#607D8B"
       },
       "LT5": {
-        "primary": "#95A5A6",
-        "secondary": "#95A5A6"
+        "primary": "#000000",
+        "secondary": "#000000"
       }
     }
   },
-  "updated_at": 1798120412,
+  "updated_at": 1798151094,
   "source": "crystalpvp-tierlist-bot"
 }
