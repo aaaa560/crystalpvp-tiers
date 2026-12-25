@@ -85,7 +85,8 @@
     "RajadaDeFe7": "LT5",
     "_Zushe": "LT3",
     "Japan7_": "HT4",
-    "LowlandWalnut20": "HT5"
+    "LowlandWalnut20": "HT5",
+    "Utilify": "LT4"
   },
   "sword": {
     "198EasyWIn": "HT4",
@@ -233,6 +234,6 @@
       }
     }
   },
-  "updated_at": 1798235495,
+  "updated_at": 1798235779,
   "source": "crystalpvp-tierlist-bot"
 }
