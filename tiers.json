@@ -190,12 +190,12 @@
     },
     "smp": {
       "HT1": {
-        "primary": "#992D22",
-        "secondary": "#992D22"
+        "primary": "#E6DC1F",
+        "secondary": "#E6DC1F"
       },
       "LT1": {
-        "primary": "#A84300",
-        "secondary": "#A84300"
+        "primary": "#A4963A",
+        "secondary": "#A4963A"
       },
       "HT2": {
         "primary": "#206694",
@@ -231,6 +231,6 @@
       }
     }
   },
-  "updated_at": 1798213056,
+  "updated_at": 1798224501,
   "source": "crystalpvp-tierlist-bot"
 }
