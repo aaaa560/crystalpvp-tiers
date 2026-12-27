@@ -87,7 +87,8 @@
     "Japan7_": "HT4",
     "LowlandWalnut20": "HT5",
     "Utilify": "LT4",
-    "Ryzen73700X": "LT3"
+    "Ryzen73700X": "LT3",
+    "V1vaa_": "LT3"
   },
   "sword": {
     "198EasyWIn": "HT4",
@@ -235,6 +236,6 @@
       }
     }
   },
-  "updated_at": 1798350414,
+  "updated_at": 1798350564,
   "source": "crystalpvp-tierlist-bot"
 }
