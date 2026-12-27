@@ -2,7 +2,7 @@
   "success": true,
   "crystal": {
     "133xx": "HT5",
-    "198EasyWin": "LT4",
+    "198EasyWin": "HT4",
     "Aryton_Smoker": "LT3",
     "BasicWhey": "HT5",
     "Belonex00PVP": "LT5",
@@ -235,6 +235,6 @@
       }
     }
   },
-  "updated_at": 1798350073,
+  "updated_at": 1798350414,
   "source": "crystalpvp-tierlist-bot"
 }
