@@ -106,7 +106,8 @@
     "skFinxx": "HT5",
     "swagideal": "LT4",
     "RajadaDeFe7": "HT5",
-    "yCurtBr": "LT4"
+    "yCurtBr": "LT4",
+    "Contariando": "LT4"
   },
   "smp": {},
   "colors": {
@@ -237,6 +238,6 @@
       }
     }
   },
-  "updated_at": 1798417746,
+  "updated_at": 1798418731,
   "source": "crystalpvp-tierlist-bot"
 }
