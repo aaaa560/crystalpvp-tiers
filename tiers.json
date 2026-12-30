@@ -57,7 +57,6 @@
     "k1rbexp": "HT5",
     "killermidasyt": "LT2",
     "kvn1011": "LT4",
-    "loiqy": "LT3",
     "lorethy_": "LT5",
     "luguiraz": "HT5",
     "melowzky_": "LT3",
@@ -88,7 +87,8 @@
     "LowlandWalnut20": "HT5",
     "Utilify": "LT4",
     "Ryzen73700X": "LT3",
-    "V1vaa_": "LT3"
+    "V1vaa_": "LT3",
+    "swagideal": "LT3"
   },
   "sword": {
     "198EasyWIn": "HT4",
@@ -238,6 +238,6 @@
       }
     }
   },
-  "updated_at": 1798418731,
+  "updated_at": 1798656862,
   "source": "crystalpvp-tierlist-bot"
 }
